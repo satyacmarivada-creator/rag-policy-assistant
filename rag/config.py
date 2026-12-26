@@ -10,9 +10,9 @@ EMBED_MODEL = os.getenv("EMBED_MODEL", "BAAI/bge-small-en-v1.5")
 RERANK_MODEL = os.getenv("RERANK_MODEL", "Xenova/ms-marco-MiniLM-L-6-v2")
 CHUNKING = os.getenv("CHUNKING", "section")          # section | section-plain | fixed
 TOP_K = int(os.getenv("TOP_K", "4"))                   # passages given to the model
-CANDIDATES = int(os.getenv("CANDIDATES", "20"))        # passages each retriever returns before fusion
+CANDIDATES = int(os.getenv("CANDIDATES", "10"))        # passages each retriever returns; all are reranked
 # Below this reranker score the documents are taken not to cover the question, and no model is asked.
-MIN_RERANK_SCORE = float(os.getenv("MIN_RERANK_SCORE", "-2.0"))
+MIN_RERANK_SCORE = float(os.getenv("MIN_RERANK_SCORE", "-8.0"))   # calibrated in eval/results.md
 
 # Answer generation: ollama (default, local) | bedrock | anthropic
 LLM_PROVIDER = os.getenv("LLM_PROVIDER", "ollama")

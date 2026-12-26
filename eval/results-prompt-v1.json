@@ -1,0 +1,624 @@
+{
+  "retrieval": [
+    {
+      "strategy": "section",
+      "mode": "bm25",
+      "hit@1": 0.6842105263157895,
+      "hit@3": 0.8157894736842105,
+      "hit@4": 0.868421052631579,
+      "mrr": 0.7684210526315789,
+      "paraphrase_hit@1": 0.4,
+      "ms_per_query": 0,
+      "misses": [
+        "q10",
+        "q19",
+        "q22",
+        "q34",
+        "q38"
+      ]
+    },
+    {
+      "strategy": "section",
+      "mode": "dense",
+      "hit@1": 0.8157894736842105,
+      "hit@3": 0.9473684210526315,
+      "hit@4": 0.9736842105263158,
+      "mrr": 0.8831453634085213,
+      "paraphrase_hit@1": 0.7,
+      "ms_per_query": 10,
+      "misses": [
+        "q37"
+      ]
+    },
+    {
+      "strategy": "section",
+      "mode": "hybrid",
+      "hit@1": 0.7631578947368421,
+      "hit@3": 0.9210526315789473,
+      "hit@4": 0.9473684210526315,
+      "mrr": 0.8524853801169591,
+      "paraphrase_hit@1": 0.55,
+      "ms_per_query": 11,
+      "misses": [
+        "q19",
+        "q38"
+      ]
+    },
+    {
+      "strategy": "section",
+      "mode": "hybrid+rerank",
+      "hit@1": 0.868421052631579,
+      "hit@3": 0.9736842105263158,
+      "hit@4": 0.9736842105263158,
+      "mrr": 0.9204260651629074,
+      "paraphrase_hit@1": 0.75,
+      "ms_per_query": 1030,
+      "misses": [
+        "q37"
+      ]
+    },
+    {
+      "strategy": "section-plain",
+      "mode": "bm25",
+      "hit@1": 0.7368421052631579,
+      "hit@3": 0.8157894736842105,
+      "hit@4": 0.868421052631579,
+      "mrr": 0.7984962406015037,
+      "paraphrase_hit@1": 0.5,
+      "ms_per_query": 0,
+      "misses": [
+        "q10",
+        "q19",
+        "q22",
+        "q34",
+        "q38"
+      ]
+    },
+    {
+      "strategy": "section-plain",
+      "mode": "dense",
+      "hit@1": 0.8157894736842105,
+      "hit@3": 0.9473684210526315,
+      "hit@4": 0.9736842105263158,
+      "mrr": 0.8837719298245613,
+      "paraphrase_hit@1": 0.7,
+      "ms_per_query": 16,
+      "misses": [
+        "q34"
+      ]
+    },
+    {
+      "strategy": "section-plain",
+      "mode": "hybrid",
+      "hit@1": 0.7894736842105263,
+      "hit@3": 0.9210526315789473,
+      "hit@4": 0.9210526315789473,
+      "mrr": 0.863450292397661,
+      "paraphrase_hit@1": 0.6,
+      "ms_per_query": 16,
+      "misses": [
+        "q19",
+        "q34",
+        "q38"
+      ]
+    },
+    {
+      "strategy": "section-plain",
+      "mode": "hybrid+rerank",
+      "hit@1": 0.8157894736842105,
+      "hit@3": 0.8947368421052632,
+      "hit@4": 0.9473684210526315,
+      "mrr": 0.8730576441102758,
+      "paraphrase_hit@1": 0.65,
+      "ms_per_query": 914,
+      "misses": [
+        "q30",
+        "q37"
+      ]
+    },
+    {
+      "strategy": "fixed",
+      "mode": "bm25",
+      "hit@1": 0.7631578947368421,
+      "hit@3": 0.8947368421052632,
+      "hit@4": 0.9210526315789473,
+      "mrr": 0.8355263157894737,
+      "paraphrase_hit@1": 0.55,
+      "ms_per_query": 0,
+      "misses": [
+        "q10",
+        "q19",
+        "q38"
+      ]
+    },
+    {
+      "strategy": "fixed",
+      "mode": "dense",
+      "hit@1": 0.7894736842105263,
+      "hit@3": 0.9473684210526315,
+      "hit@4": 0.9736842105263158,
+      "mrr": 0.8735380116959064,
+      "paraphrase_hit@1": 0.65,
+      "ms_per_query": 16,
+      "misses": [
+        "q37"
+      ]
+    },
+    {
+      "strategy": "fixed",
+      "mode": "hybrid",
+      "hit@1": 0.8157894736842105,
+      "hit@3": 0.8947368421052632,
+      "hit@4": 0.9210526315789473,
+      "mrr": 0.8708646616541353,
+      "paraphrase_hit@1": 0.65,
+      "ms_per_query": 16,
+      "misses": [
+        "q10",
+        "q19",
+        "q38"
+      ]
+    },
+    {
+      "strategy": "fixed",
+      "mode": "hybrid+rerank",
+      "hit@1": 0.8157894736842105,
+      "hit@3": 1.0,
+      "hit@4": 1.0,
+      "mrr": 0.8947368421052634,
+      "paraphrase_hit@1": 0.65,
+      "ms_per_query": 1124,
+      "misses": []
+    }
+  ],
+  "threshold": {
+    "answerable_min": -7.2,
+    "answerable_median": 1.7,
+    "unanswerable_max": -5.87,
+    "unanswerable_median": -11.02,
+    "threshold": -8.0,
+    "answerable_below_threshold": [],
+    "unanswerable_above_threshold": [
+      "n02"
+    ]
+  },
+  "answers": {
+    "model": "ollama:qwen2.5:3b",
+    "chunking": "section",
+    "fact_recall": 0.7894736842105263,
+    "cited_correctly": 0.8947368421052632,
+    "wrongly_refused": 0.10526315789473684,
+    "refused_unanswerable": 1.0,
+    "median_generate_s": 13.615,
+    "results": [
+      {
+        "id": "q01",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "Full-time employees receive 25 days of paid annual leave per calendar year [1].",
+        "seconds": 31.64,
+        "warnings": []
+      },
+      {
+        "id": "q02",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] Employees with five or more years of service receive 28 days of paid annual leave. Since you have six years of service, you qualify for 28 days.",
+        "seconds": 18.37,
+        "warnings": []
+      },
+      {
+        "id": "q03",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "Up to 5 unused days can be carried over into the next year. They must be used by March 31, or they expire. [1]",
+        "seconds": 6.88,
+        "warnings": []
+      },
+      {
+        "id": "q04",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "You need to ask at least 4 weeks in advance for your request. [3]",
+        "seconds": 17.79,
+        "warnings": []
+      },
+      {
+        "id": "q05",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] Employees receive 10 days of paid sick leave per year.",
+        "seconds": 15.19,
+        "warnings": []
+      },
+      {
+        "id": "q06",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "You need to bring a note from your doctor if your absence is longer than 3 consecutive working days [1].",
+        "seconds": 7.82,
+        "warnings": []
+      },
+      {
+        "id": "q07",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "Adoptive parents receive 12 weeks of fully paid parental leave [1].",
+        "seconds": 15.22,
+        "warnings": []
+      },
+      {
+        "id": "q08",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] She can receive 20 weeks of fully paid parental leave.",
+        "seconds": 8.85,
+        "warnings": []
+      },
+      {
+        "id": "q09",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "You need to have completed 6 months of service to be eligible for parental leave [1].",
+        "seconds": 8.63,
+        "warnings": []
+      },
+      {
+        "id": "q10",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] You are allowed up to 5 paid days for the death of an immediate family member.",
+        "seconds": 16.42,
+        "warnings": []
+      },
+      {
+        "id": "q11",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "Yes, there is a paid sabbatical. Employees can take a paid sabbatical of 4 weeks after 7 years of service, and it must be agreed with your manager at least 3 months in advance [1].",
+        "seconds": 8.82,
+        "warnings": []
+      },
+      {
+        "id": "q12",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "You must use the TripDesk portal to book flights and hotels [1].",
+        "seconds": 12.16,
+        "warnings": []
+      },
+      {
+        "id": "q13",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "Only a vice president's approval is required for flying business class. [1]",
+        "seconds": 8.66,
+        "warnings": []
+      },
+      {
+        "id": "q14",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "Premium economy is allowed for flights of 6 hours or more. [1]",
+        "seconds": 10.68,
+        "warnings": []
+      },
+      {
+        "id": "q15",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] The nightly hotel limit in London is $320, which is the limit for high-cost cities.",
+        "seconds": 12.92,
+        "warnings": []
+      },
+      {
+        "id": "q16",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] The meal per diem for overnight trips is $75 in most cities, including Denver.",
+        "seconds": 14.64,
+        "warnings": []
+      },
+      {
+        "id": "q17",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] Driving a personal car on business is reimbursed at $0.67 per mile.",
+        "seconds": 13.37,
+        "warnings": []
+      },
+      {
+        "id": "q18",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "Submit expenses in the Ledgerly app within 30 days of the expense [1].",
+        "seconds": 17.57,
+        "warnings": []
+      },
+      {
+        "id": "q19",
+        "answerable": true,
+        "facts": false,
+        "cited_correctly": false,
+        "refused": true,
+        "answer": "The policies I have do not cover that.",
+        "seconds": 11.7,
+        "warnings": []
+      },
+      {
+        "id": "q20",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] states that passwords must be at least 14 characters.",
+        "seconds": 13.57,
+        "warnings": []
+      },
+      {
+        "id": "q21",
+        "answerable": true,
+        "facts": false,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "No, multi-factor authentication (MFA) requires using the Authenticator app or a hardware security key, not SMS codes. [2]",
+        "seconds": 14.98,
+        "warnings": []
+      },
+      {
+        "id": "q22",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": false,
+        "refused": false,
+        "answer": "You must report the lost or stolen device to the Security Team within 1 hour at security@quillmark.example, or by calling the IT help desk at extension 4357 [1].",
+        "seconds": 16.09,
+        "warnings": []
+      },
+      {
+        "id": "q23",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "According to [1], Employee health and payroll data are classified as Restricted.",
+        "seconds": 15.45,
+        "warnings": []
+      },
+      {
+        "id": "q24",
+        "answerable": true,
+        "facts": false,
+        "cited_correctly": true,
+        "refused": true,
+        "answer": "The policies I have do not cover that. [1]",
+        "seconds": 9.08,
+        "warnings": []
+      },
+      {
+        "id": "q25",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] Quillmark is hybrid by default. Employees assigned to an office work there at least 2 days a week.",
+        "seconds": 13.66,
+        "warnings": []
+      },
+      {
+        "id": "q26",
+        "answerable": true,
+        "facts": false,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] Employees may work from another location in their country of employment for up to 30 days a year. Therefore, you can work from Portugal for a few weeks.",
+        "seconds": 18.78,
+        "warnings": []
+      },
+      {
+        "id": "q27",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "The home office allowance is $600. [1]",
+        "seconds": 10.82,
+        "warnings": []
+      },
+      {
+        "id": "q28",
+        "answerable": true,
+        "facts": false,
+        "cited_correctly": true,
+        "refused": true,
+        "answer": "The policies I have do not cover that. [1]",
+        "seconds": 11.61,
+        "warnings": []
+      },
+      {
+        "id": "q29",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] Every employee has a learning budget of $1,500 per calendar year.",
+        "seconds": 17.73,
+        "warnings": []
+      },
+      {
+        "id": "q30",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] The company matches 100% of contributions up to 4% of salary, and 50% of the next 2%.",
+        "seconds": 17.98,
+        "warnings": []
+      },
+      {
+        "id": "q31",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "Employees receive stock options when they join, with vesting over 4 years, starting with a 1-year cliff where 25% vests after the first year, and then monthly thereafter. [1]",
+        "seconds": 15.11,
+        "warnings": []
+      },
+      {
+        "id": "q32",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] The referral bonus is $3,000 for regular roles and $5,000 for hard-to-fill engineering roles.",
+        "seconds": 12.86,
+        "warnings": []
+      },
+      {
+        "id": "q33",
+        "answerable": true,
+        "facts": false,
+        "cited_correctly": true,
+        "refused": true,
+        "answer": "The policies I have do not cover that. [1]",
+        "seconds": 10.29,
+        "warnings": []
+      },
+      {
+        "id": "q34",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] Employees over $5,000 but under $50,000 require approval from the department head. Therefore, a $20,000 purchase would be approved by the department head.",
+        "seconds": 18.18,
+        "warnings": []
+      },
+      {
+        "id": "q35",
+        "answerable": true,
+        "facts": false,
+        "cited_correctly": false,
+        "refused": false,
+        "answer": "According to [3], purchases over $5,000 require a purchase order, which is raised in the Procure app.",
+        "seconds": 13.77,
+        "warnings": []
+      },
+      {
+        "id": "q36",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] The probation period is 3 months.",
+        "seconds": 12.49,
+        "warnings": []
+      },
+      {
+        "id": "q37",
+        "answerable": true,
+        "facts": false,
+        "cited_correctly": false,
+        "refused": false,
+        "answer": "[1] Employees receive leave accrual at 1/12 of the yearly allowance on the first day of each month.",
+        "seconds": 9.87,
+        "warnings": []
+      },
+      {
+        "id": "q38",
+        "answerable": true,
+        "facts": true,
+        "cited_correctly": true,
+        "refused": false,
+        "answer": "[1] Your mandatory trainings must be completed within your first 14 days.",
+        "seconds": 14.24,
+        "warnings": []
+      },
+      {
+        "id": "n01",
+        "answerable": false,
+        "refused": true,
+        "answer": "The policies I have do not cover that. Please ask the People Team or the relevant policy owner.",
+        "seconds": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "n02",
+        "answerable": false,
+        "refused": true,
+        "answer": "The policies I have do not cover that.",
+        "seconds": 6.38,
+        "warnings": []
+      },
+      {
+        "id": "n03",
+        "answerable": false,
+        "refused": true,
+        "answer": "The policies I have do not cover that. Please ask the People Team or the relevant policy owner.",
+        "seconds": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "n04",
+        "answerable": false,
+        "refused": true,
+        "answer": "The policies I have do not cover that. Please ask the People Team or the relevant policy owner.",
+        "seconds": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "n05",
+        "answerable": false,
+        "refused": true,
+        "answer": "The policies I have do not cover that. Please ask the People Team or the relevant policy owner.",
+        "seconds": 0.0,
+        "warnings": []
+      },
+      {
+        "id": "n06",
+        "answerable": false,
+        "refused": true,
+        "answer": "The policies I have do not cover that. Please ask the People Team or the relevant policy owner.",
+        "seconds": 0.0,
+        "warnings": []
+      }
+    ]
+  }
+}

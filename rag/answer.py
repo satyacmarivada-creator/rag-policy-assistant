@@ -9,6 +9,7 @@ from .chunking import chunk_corpus
 from .llm import LLM
 from .retrieval import FastEmbedder, FastReranker, Hit, Retriever
 
+NO_ANSWER = "Sorry, I could not write an answer to that. Please try rephrasing the question."
 NOT_COVERED = "The policies I have do not cover that. Please ask the People Team or the relevant policy owner."
 
 SYSTEM = """You answer employees' questions about Quillmark Robotics policies.
@@ -57,6 +58,11 @@ class Assistant:
                     "timings": {"retrieve_s": round(t1 - t0, 2), "generate_s": 0.0}}
         text = self.llm.generate(SYSTEM, build_prompt(question, hits)).strip()
         t2 = time.perf_counter()
+        if not CITATION.sub("", text).strip(" .\n"):
+            # The small model sometimes replies with only a citation such as "[1]": no answer to show.
+            return {**result, "answer": NO_ANSWER, "covered": False, "citations": [],
+                    "warnings": [f"The model returned no answer text ({text!r})."],
+                    "timings": {"retrieve_s": round(t1 - t0, 2), "generate_s": round(t2 - t1, 2)}}
         valid, invalid = check_citations(text, len(hits))
         covered = "do not cover that" not in text.lower()
         warnings = []

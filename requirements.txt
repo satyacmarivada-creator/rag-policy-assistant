@@ -1,0 +1,10 @@
+fastembed>=0.9        # local ONNX embedding and reranking models
+rank-bm25>=0.2
+numpy
+fastapi
+uvicorn
+pyyaml
+ollama                # default answer model (local)
+# Optional, only for other providers:
+#   boto3       LLM_PROVIDER=bedrock
+#   anthropic   LLM_PROVIDER=anthropic

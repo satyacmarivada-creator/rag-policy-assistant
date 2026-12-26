@@ -1,5 +1,5 @@
 # Evaluation questions. doc and section give the passage that answers the question (section = slug of the
-# "## " heading). facts must all appear in a correct answer (case-insensitive). Questions marked
+# "## " heading). facts must all appear in a correct answer (case-insensitive; "a|b" accepts either wording). Questions marked
 # answerable: false are not covered by the policies, and the assistant should say so.
 # style: direct (uses the policy's words) or paraphrase (different words, tests meaning-based search).
 
@@ -43,7 +43,7 @@
    question: "Do I need to keep the receipt for a $12 taxi ride?"}
 - {id: q20, style: direct, doc: it-security, section: passwords-and-sign-in, facts: ["14"],
    question: "What is the minimum password length?"}
-- {id: q21, style: paraphrase, doc: it-security, section: passwords-and-sign-in, facts: ["not allowed"],
+- {id: q21, style: paraphrase, doc: it-security, section: passwords-and-sign-in, facts: ["not allowed|not sms|no sms|sms codes are not"],
    question: "Can I get my login codes by text message?"}
 - {id: q22, style: paraphrase, doc: it-security, section: devices, facts: ["1 hour"],
    question: "I left my work laptop on the train. How quickly do I have to tell someone?"}

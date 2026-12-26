@@ -45,7 +45,7 @@ def retrieval_eval(questions, embedder, reranker, k) -> list[dict]:
         for mode in MODES:
             ranks, t0 = {}, time.perf_counter()
             for q in answerable:
-                ranks[q["id"]] = first_hit_rank(retriever.search(q["question"], mode, top_k=10), q)
+                ranks[q["id"]] = first_hit_rank(retriever.search(q["question"], mode, top_k=10, candidates=max(config.CANDIDATES, 10)), q)
             seconds = (time.perf_counter() - t0) / len(answerable)
 
             def metrics(qs):
@@ -64,7 +64,7 @@ def retrieval_eval(questions, embedder, reranker, k) -> list[dict]:
 
 def threshold_eval(questions, embedder, reranker) -> dict:
     retriever = Retriever(chunk_corpus(config.DOCS_DIR, config.CHUNKING), embedder, reranker)
-    tops = {q["id"]: retriever.search(q["question"], "hybrid+rerank", top_k=1)[0].score for q in questions}
+    tops = {q["id"]: retriever.search(q["question"], "hybrid+rerank", top_k=1, candidates=config.CANDIDATES)[0].score for q in questions}
     yes = sorted(tops[q["id"]] for q in questions if q.get("answerable", True))
     no = sorted(tops[q["id"]] for q in questions if not q.get("answerable", True))
     return {"answerable_min": round(yes[0], 2), "answerable_median": round(statistics.median(yes), 2),
@@ -82,7 +82,8 @@ def answer_eval(questions, embedder, reranker) -> dict:
     for q in questions:
         r = assistant.answer(q["question"])
         if q.get("answerable", True):
-            facts_ok = all(f.lower() in r["answer"].lower() for f in q["facts"])
+            # each fact may list accepted wordings separated by "|"
+            facts_ok = all(any(alt.lower() in r["answer"].lower() for alt in f.split("|")) for f in q["facts"])
             cited_ok = any(c["id"].split("#")[0] == q["doc"] and c["id"].endswith("#" + q["section"])
                            for c in r["citations"]) if config.CHUNKING != "fixed" else bool(r["citations"])
             row = {"id": q["id"], "answerable": True, "facts": facts_ok, "cited_correctly": cited_ok,
