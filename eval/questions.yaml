@@ -1,0 +1,87 @@
+# Evaluation questions. doc and section give the passage that answers the question (section = slug of the
+# "## " heading). facts must all appear in a correct answer (case-insensitive). Questions marked
+# answerable: false are not covered by the policies, and the assistant should say so.
+# style: direct (uses the policy's words) or paraphrase (different words, tests meaning-based search).
+
+- {id: q01, style: direct, doc: leave-policy, section: annual-leave, facts: ["25"],
+   question: "How many days of annual leave do full-time employees get?"}
+- {id: q02, style: paraphrase, doc: leave-policy, section: annual-leave, facts: ["28"],
+   question: "I've been here six years. How much vacation do I get now?"}
+- {id: q03, style: direct, doc: leave-policy, section: annual-leave, facts: ["5", "March 31"],
+   question: "How many unused annual leave days can be carried over, and until when?"}
+- {id: q04, style: paraphrase, doc: leave-policy, section: annual-leave, facts: ["4 weeks"],
+   question: "I want to take two weeks off in summer. How far ahead do I need to ask?"}
+- {id: q05, style: direct, doc: leave-policy, section: sick-leave, facts: ["10"],
+   question: "How many paid sick days do we get per year?"}
+- {id: q06, style: paraphrase, doc: leave-policy, section: sick-leave, facts: ["3"],
+   question: "When do I need to bring a note from my doctor if I'm ill?"}
+- {id: q07, style: direct, doc: leave-policy, section: parental-leave, facts: ["12 weeks"],
+   question: "How much parental leave do adoptive parents get?"}
+- {id: q08, style: paraphrase, doc: leave-policy, section: parental-leave, facts: ["20 weeks"],
+   question: "My wife and I are expecting; she works here too and is giving birth. How long can she stay home on full pay?"}
+- {id: q09, style: direct, doc: leave-policy, section: parental-leave, facts: ["6 months"],
+   question: "How long do I need to have worked here to be eligible for parental leave?"}
+- {id: q10, style: paraphrase, doc: leave-policy, section: bereavement-leave, facts: ["5"],
+   question: "My father passed away. How many days off am I allowed?"}
+- {id: q11, style: direct, doc: leave-policy, section: unpaid-leave-and-sabbaticals, facts: ["4 weeks", "7 years"],
+   question: "Is there a paid sabbatical, and when can I take it?"}
+- {id: q12, style: direct, doc: travel-and-expenses, section: booking-travel, facts: ["TripDesk"],
+   question: "Which portal must I use to book flights and hotels?"}
+- {id: q13, style: paraphrase, doc: travel-and-expenses, section: booking-travel, facts: ["vice president"],
+   question: "Who has to sign off if I want to fly business class?"}
+- {id: q14, style: direct, doc: travel-and-expenses, section: booking-travel, facts: ["6 hours"],
+   question: "When is premium economy allowed?"}
+- {id: q15, style: direct, doc: travel-and-expenses, section: hotels, facts: ["$320"],
+   question: "What is the hotel limit per night in London?"}
+- {id: q16, style: paraphrase, doc: travel-and-expenses, section: meals-and-per-diem, facts: ["$75"],
+   question: "How much can I spend on food each day on an overnight trip to Denver?"}
+- {id: q17, style: paraphrase, doc: travel-and-expenses, section: ground-transport-and-mileage, facts: ["0.67"],
+   question: "I drove my own car to visit a customer. What do I get back per mile?"}
+- {id: q18, style: direct, doc: travel-and-expenses, section: submitting-expenses, facts: ["30 days"],
+   question: "How soon do I need to submit expenses?"}
+- {id: q19, style: paraphrase, doc: travel-and-expenses, section: submitting-expenses, facts: ["$25"],
+   question: "Do I need to keep the receipt for a $12 taxi ride?"}
+- {id: q20, style: direct, doc: it-security, section: passwords-and-sign-in, facts: ["14"],
+   question: "What is the minimum password length?"}
+- {id: q21, style: paraphrase, doc: it-security, section: passwords-and-sign-in, facts: ["not allowed"],
+   question: "Can I get my login codes by text message?"}
+- {id: q22, style: paraphrase, doc: it-security, section: devices, facts: ["1 hour"],
+   question: "I left my work laptop on the train. How quickly do I have to tell someone?"}
+- {id: q23, style: direct, doc: it-security, section: data-classification, facts: ["Restricted"],
+   question: "How is payroll data classified?"}
+- {id: q24, style: paraphrase, doc: it-security, section: using-ai-tools, facts: ["review"],
+   question: "Can I merge code that an AI assistant wrote for me straight away?"}
+- {id: q25, style: direct, doc: remote-work, section: hybrid-schedule, facts: ["2 days"],
+   question: "How many days a week do hybrid employees work in the office?"}
+- {id: q26, style: paraphrase, doc: remote-work, section: working-from-another-location, facts: ["20"],
+   question: "Can I work from Portugal for a few weeks?"}
+- {id: q27, style: direct, doc: remote-work, section: home-office, facts: ["$600"],
+   question: "How much is the home office allowance?"}
+- {id: q28, style: paraphrase, doc: remote-work, section: coworking, facts: ["$250"],
+   question: "I'm fully remote. Will the company pay for a shared desk space near my home?"}
+- {id: q29, style: direct, doc: benefits, section: learning-budget, facts: ["$1,500"],
+   question: "What is the yearly learning budget?"}
+- {id: q30, style: paraphrase, doc: benefits, section: retirement, facts: ["4%"],
+   question: "How much does the company put into my retirement plan?"}
+- {id: q31, style: paraphrase, doc: benefits, section: equity, facts: ["4 years", "1-year cliff"],
+   question: "How do my stock options vest?"}
+- {id: q32, style: direct, doc: benefits, section: referral-bonus, facts: ["$3,000"],
+   question: "How much is the referral bonus?"}
+- {id: q33, style: paraphrase, doc: code-of-conduct, section: gifts-and-hospitality, facts: ["$100"],
+   question: "A supplier sent me a bottle of wine worth $150. Can I keep it?"}
+- {id: q34, style: paraphrase, doc: procurement, section: approval-limits, facts: ["department head"],
+   question: "Who approves a $20,000 purchase?"}
+- {id: q35, style: direct, doc: procurement, section: when-you-need-a-purchase-order, facts: ["$1,000"],
+   question: "Above what amount do I need a purchase order?"}
+- {id: q36, style: direct, doc: onboarding, section: probation, facts: ["3 months"],
+   question: "How long is the probation period?"}
+- {id: q37, style: paraphrase, doc: onboarding, section: getting-help, facts: ["last working day"],
+   question: "When do we get paid each month?"}
+- {id: q38, style: paraphrase, doc: onboarding, section: first-week, facts: ["14 days"],
+   question: "I just started. By when must I finish my mandatory trainings?"}
+- {id: n01, answerable: false, question: "Can I bring my dog to the office?"}
+- {id: n02, answerable: false, question: "What is the company's policy on stock buybacks?"}
+- {id: n03, answerable: false, question: "How many parking spaces does the Berlin office have?"}
+- {id: n04, answerable: false, question: "Who won the company hackathon last year?"}
+- {id: n05, answerable: false, question: "What is the dress code for client meetings?"}
+- {id: n06, answerable: false, question: "How do I reset the coffee machine?"}
